@@ -13,7 +13,121 @@ editor: visual
 
 ## Data Preparation
 
+1.  Load packages required
+
+    ```{r}
+    # after "install.packages", load the required packages
+    library("tidyverse")
+    library("janitor")
+    library("ggplot2")
+    library("plotly")
+    ```
+
+2.  Add and view data
+
+    ```{r}
+    # load in the data
+    MPA <- read.csv("marine-protected-areas.csv")
+
+    # view the data
+    head(MPA)
+
+    ```
+
+3.  Clean the data
+
+    ```{r}
+    # cleaning data using "janitor" package as the headings have spaces
+    cleanMPA <- clean_names(MPA)
+
+    # right now, the data includes 187 countries, I will only be using regions to reduce complexity
+    # the database has already created a regional entity, these have "(WB)" which will be selected
+    # as this data also looks at global targets, the database has also already a "World" entity, which we will also select 
+    regionalMPA <- cleanMPA %>%
+      filter(grepl("(WB)", entity) | entity == "World")
+
+    # now, we will also be cleaning the data again to remove "(WB)"
+    regionalMPA$entity <- gsub("\\s*\\(WB\\)$", "", regionalMPA$entity)
+
+    # the data currently does not see year as a factor
+    regionalMPA$year <- as.factor(regionalMPA$year)
+    ```
+
 ## Visualisation
+
+5.  Initial Plot
+
+    ```{r}
+    initialplot <- ggplot(regionalMPA,
+                          aes(x = year,
+                              y = marine_protected_areas_of_territorial_waters,
+                              group = entity,
+                              text = entity)) +
+      geom_line(linetype = "solid", linewidth = 0.5) +
+      geom_point() +
+      annotate("segment", 
+               x = 1, xend = 13,
+               y = 30, yend = 30,
+               color = "blue", linetype = "22") +
+      labs(title = "Marine Protected Areas for Global Regions",
+           subtitle = "Share of Territorial Waters Protected (%) between 2013-2025 Against Global Target",
+           x = "Years",
+           y = "Marine Protected Areas (%)")
+
+    initialplot
+    ```
+
+6.  Making edits
+
+    There are multiple things wrong with this plot:
+
+    - Functional issues: no key, X-axis does not start at 2013, Y-axis does not start at 0
+
+    - Visual issues: title is not central, no key to distinguish the datas, no background
+
+    ```{r}
+    # Firstly, we will take care of the functional issues outlined
+
+    # I want to make sure you can see all of the Y-axis numbers and make the plot start at x = 2013 and y = 0
+
+    MPAPlotAmendments <- initialplot +
+      scale_y_continuous(limits = c(0,36),
+                        breaks = seq(0, 36, by = 2),
+                        expand = expansion(mult = c(0, 0.02))) +
+      scale_x_discrete(expand = expansion(add = c(0, 4)))
+
+
+    # Another functional issue, is the lack of a key to identify regions and World
+
+    MPAPlotAmendments2 <- MPAPlotAmendments +
+      geom_text(data = ~ filter(.x, year == "2025"),
+                aes(label = ifelse(entity == "Middle East, North Africa, Afghanistan and Pakistan",
+                                   stringr::str_wrap(entity, width = 25), entity)), #wanted to wrap this longer label
+                hjust = 0, nudge_x = 0.15, size = 3, lineheight = 0.9) +
+      annotate("text", x = 13.15, y = 30, label = "Global Target: 30% by 2030",
+               hjust = 0, size = 3, color = "blue") 
+
+    MPAPlotAmendments2
+    ```
+
+    ```{r}
+    # Now, I want to focus on the visual issues
+
+    # I will add colour and make the "World" database bigger
+    # first, will need to make world different to the regions
+    regions <- setdiff(unique(regionalMPA$entity), "World")
+
+    MPAPlotAmendments3 <- MPAPlotAmendments2 +
+      aes(colour = entity) +
+      geom_line(data = ~ filter(.x, entity == "World"), colour = "black", 
+                linewidth = 1.8, linetype = "solid") +
+      geom_point(data = ~ filter(.x, entity == "World"), colour = "black", size = 3) +
+      scale_colour_manual(values = c(setNames(scales::hue_pal()(length(regions)), regions), "World" = "black"))
+
+    MPAPlotAmendments3
+    ```
+
+7.  Interactive Plot - Final Plot
 
 ## Summary
 
