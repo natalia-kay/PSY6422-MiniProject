@@ -1,0 +1,20 @@
+---
+title: "Natalia Kay PSY6422 Project"
+author: "Natalia Kay"
+format: html
+editor: visual
+---
+
+# Overview
+
+## Data Origins
+
+## Research Question
+
+## Data Preparation
+
+## Visualisation
+
+## Summary
+
+## AI declaration
