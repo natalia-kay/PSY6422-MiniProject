@@ -130,7 +130,7 @@ editor: visual
 
     MarineTheme <- theme(
       plot.title = element_text(size = 16, face = "bold", hjust = 0.5),
-      plot.subtitle = element_text(hjust = 0.5),
+      plot.subtitle = element_text(size = 10, hjust = 0.5),
       plot.background = element_rect(fill = "#DCEEF8", colour = NA),
       panel.background = element_rect(fill = "#F7FBFD", colour = NA), 
       panel.grid = element_blank(),
@@ -144,7 +144,12 @@ Final Visualisation Plot
 finalPlot <- ggplotly(MPAPlotAmendments3 +
                         aes(text = paste0(entity, "<br>", year, ": ",
                                           round(marine_protected_areas_of_territorial_waters, 1), "%")) +
-                        MarineTheme)
+                        MarineTheme, 
+                      tooltip = "text") %>% 
+  style(textposition = "middle right") %>%
+  layout(title = list(text = "<b>Marine Protected Areas for Global Regions</b><br><sup>Share of Territorial Waters Protected (%) between 2013-2025, against 2030's Global Target</sup>",
+         x = 0.5, xanchor = "center"),
+         margin = list(t = 90))
 
 finalPlot
 ```
