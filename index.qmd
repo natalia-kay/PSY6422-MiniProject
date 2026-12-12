@@ -1,5 +1,6 @@
 ---
 title: "Natalia Kay PSY6422 Project"
+subtitle: "Comparing Marine Protected Areas Across Regions Against a Global Target"
 author: "Natalia Kay"
 format: html
 css: styles.css
