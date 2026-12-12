@@ -114,7 +114,8 @@ editor: visual
     # Now, I want to focus on the visual issues
 
     # I will add colour and make the "World" database bigger
-    # first, will need to make world different to the regions
+    # first, will need to make world different to the regio
+
     regions <- setdiff(unique(regionalMPA$entity), "World")
 
     MPAPlotAmendments3 <- MPAPlotAmendments2 +
@@ -125,9 +126,28 @@ editor: visual
       scale_colour_manual(values = c(setNames(scales::hue_pal()(length(regions)), regions), "World" = "black"))
 
     MPAPlotAmendments3
+    # Now i want to make my background and title central
+
+    MarineTheme <- theme(
+      plot.title = element_text(size = 16, face = "bold", hjust = 0.5),
+      plot.subtitle = element_text(hjust = 0.5),
+      plot.background = element_rect(fill = "#DCEEF8", colour = NA),
+      panel.background = element_rect(fill = "#F7FBFD", colour = NA), 
+      panel.grid = element_blank(),
+      legend.position = "none"
+    )
     ```
 
-7.  Interactive Plot - Final Plot
+Final Visualisation Plot
+
+```{r}
+finalPlot <- ggplotly(MPAPlotAmendments3 +
+                        aes(text = paste0(entity, "<br>", year, ": ",
+                                          round(marine_protected_areas_of_territorial_waters, 1), "%")) +
+                        MarineTheme)
+
+finalPlot
+```
 
 ## Summary
 
