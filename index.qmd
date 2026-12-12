@@ -139,7 +139,7 @@ editor: visual
     )
     ```
 
-Final Visualisation Plot
+## Final Visualisation Plot
 
 ```{r}
 finalPlot <- ggplotly(MPAPlotAmendments3 +
