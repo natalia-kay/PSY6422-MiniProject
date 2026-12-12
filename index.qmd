@@ -2,6 +2,7 @@
 title: "Natalia Kay PSY6422 Project"
 author: "Natalia Kay"
 format: html
+css: styles.css
 editor: visual
 ---
 
