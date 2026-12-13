@@ -210,13 +210,11 @@ Finally, two regions remained statutory for large lengths of time. South Asia, m
 
 ## Summary
 
-### Key Findings
-
 The final visualisation showed no regions, nor the world, has reached the global target (30%) of marine protected areas. The closest to reach this target was in 2019 to 2020 by North America at 25.2%. However, this has changed due to North America decreasing in MPA. Currently, the closest to this target is East Asia and the Pacific at 24.1%. The findings also show South Asia (0.4%) and the Middle East, North Africa, Afghanistan, and Pakistan (1.4%) to be stationary, which may explain why the World, as a whole, might fail to reach the global target. However, this is assumed to be because of the fishing communities within these regions reliant on marine resources.
 
 ### Limitations
 
-- Whilst this project tries to explain why the regions rise, fall, or remain stationary, this is solely on inferences. No research explains explicitly what is occurring within these regions.
+- Whilst this project tries to explain why the regions rise, fall, or remain stationary, this is solely based on inferences. No research explains explicitly why the trends occur within these regions.
 
 - This project uses regions established by World Bank. Note that these regions vary in countries within. For instance: North America only consists of 3 countries, whilst East Asia and Pacific consist of 38. In smaller regions, a single country can affect the chart drastically in comparison to a larger region.
 
@@ -224,9 +222,15 @@ The final visualisation showed no regions, nor the world, has reached the global
 
 ### Future Directions
 
-Future directions can look at whether the techniques used to protect these marine areas, are actually effective. This can inform what techniques are beneficial to use in order to protect these marine areas, and what should be avoided. Therefore, providing a plan of action to this lineplot, to help reach the 30% global target.
+Future directions can look at whether the techniques used to protect these marine areas, are actually effective. This can inform what techniques are beneficial to use in order to protect these marine areas, and what should be avoided. Therefore, providing a plan of action to this line plot, to help reach the 30% global target.
 
 ## AI declaration
+
+I used AI in accordance to the University of Sheffield's guidelines. For example:
+
+- The Git tile in RStudio did not come up. I used AI to help me, AI said to write "git status" in the terminal and follow the steps the terminal recommended.
+
+- During my coding, sometimes the code did not work regardless of following the lecture slides. I used AI to help me understand and explain the errors and tracebacks within this project.
 
 ## References:
 
