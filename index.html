@@ -96,10 +96,39 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="fullcontent quarto-light">
+<body class="quarto-light">
 
-<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
-
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article toc-left">
+<div id="quarto-sidebar-toc-left" class="sidebar toc-left">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#project-motivation" id="toc-project-motivation" class="nav-link" data-scroll-target="#project-motivation">Project Motivation</a></li>
+  <li><a href="#data-origins" id="toc-data-origins" class="nav-link" data-scroll-target="#data-origins">Data Origins</a></li>
+  <li><a href="#research-question" id="toc-research-question" class="nav-link" data-scroll-target="#research-question">Research Question</a></li>
+  <li><a href="#coding" id="toc-coding" class="nav-link" data-scroll-target="#coding">Coding</a>
+  <ul class="collapse">
+  <li><a href="#data-preparation" id="toc-data-preparation" class="nav-link" data-scroll-target="#data-preparation">Data Preparation</a></li>
+  <li><a href="#initial-visualisation-and-amendments" id="toc-initial-visualisation-and-amendments" class="nav-link" data-scroll-target="#initial-visualisation-and-amendments">Initial Visualisation and Amendments</a></li>
+  </ul></li>
+  <li><a href="#final-visualisation" id="toc-final-visualisation" class="nav-link" data-scroll-target="#final-visualisation">Final Visualisation</a>
+  <ul class="collapse">
+  <li><a href="#interpretations" id="toc-interpretations" class="nav-link" data-scroll-target="#interpretations">Interpretations</a></li>
+  </ul></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a>
+  <ul class="collapse">
+  <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
+  <li><a href="#future-directions" id="toc-future-directions" class="nav-link" data-scroll-target="#future-directions">Future Directions</a></li>
+  <li><a href="#ai-declaration" id="toc-ai-declaration" class="nav-link" data-scroll-target="#ai-declaration">AI declaration</a></li>
+  </ul></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+</div>
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+</div>
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -131,126 +160,87 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="overview" class="level1">
 <h1>Overview</h1>
 <p>This project focuses on marine protected areas across regions. This is to see how close the world’s regions are to reaching a 30% global target set by the United Nations. This project used open data by “Our World in Data” and R studio to code an animated line graph. This project goes further by attempting to explain the trends in data across the regions. Future directions are suggested to incorporate effectiveness of techniques, to help inform policys. This project used AI in accordance to the University of Sheffield’s guidelines.</p>
-<section id="project-motivation" class="level2">
-<h2 class="anchored" data-anchor-id="project-motivation">Project Motivation</h2>
-<p>Scientists estimate we have only identified 10-25% of species living in the ocean. This is one of Earth’s biggest mysteries. With my fascination in marine biology, I wanted to do a project regarding the ocean.</p>
-<p>In 2022, the United Nations adopted the Kunming-Montreal Global Biodiversity Framework, to protect 30% of the world’s oceans (and lands) by 2030. With data from 2013-2025, this project aims to track the regions of the worlds progress in protecting the ocean.</p>
 </section>
-<section id="data-origins" class="level2">
-<h2 class="anchored" data-anchor-id="data-origins">Data Origins</h2>
+<section id="project-motivation" class="level1">
+<h1>Project Motivation</h1>
+<p>Scientists estimate we have only identified 10-25% of species living in the ocean. This is one of Earth’s biggest mysteries. With my fascination in marine biology, I wanted to work on a project regarding the ocean.</p>
+<p>In 2022, the United Nations adopted the Kunming-Montreal Global Biodiversity Framework, to protect 30% of the world’s oceans (and lands) by 2030. With data from 2013-2025, this project aims to track the regions of the world’s progress in protecting the ocean.</p>
+</section>
+<section id="data-origins" class="level1">
+<h1>Data Origins</h1>
 <p>The data was collected by <a href="https://ourworldindata.org/">Our World in Data</a>, an organisation aimed to educate others on global issues and provide actions to solve these issues.</p>
-<p>The data covers <a href="https://ourworldindata.org/grapher/marine-protected-areas?tab=table&amp;time=latest&amp;tableFilter=all">Marine Protected Areas</a> from 2013 to 2025. This shows the percentage of marine area under protection for the world as a whole, regions, and countries. To download the .csv file, click on the link that says “Marine Protected Areas” and scroll untill you see the heading “Download”. Click download full data and put it within a folder, (for example, my file is within a folder called PSY6422-MiniProject).</p>
+<p>The data covers <a href="https://ourworldindata.org/grapher/marine-protected-areas?tab=table&amp;time=latest&amp;tableFilter=all">Marine Protected Areas</a> from 2013 to 2025. This shows the percentage of marine area under protection in the world as a whole, across regions, and countries.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>To download the .csv file, click on the link that says “Marine Protected Areas” and scroll untill you see the heading “Download”. Click Download “full data” and put it within a folder. For example, my file is within a folder called PSY6422-MiniProject.</p>
+</div>
+</div>
 <p>This dataset uses regions established by the World Bank (WB). Therefore, please look at this link beforehand to understand the <a href="https://ourworldindata.org/grapher/world-regions-according-to-the-world-bank">World Regions According to the World Bank</a></p>
-<p><strong>Note</strong>: This project used data from the most recent update in July 27, 2026. This raw data can be downloaded as a .csv file.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This project used data from the most recent update in July 27, 2026. This raw data can be downloaded as a .csv file.</p>
+</div>
+</div>
 </section>
-<section id="research-question" class="level2">
-<h2 class="anchored" data-anchor-id="research-question">Research Question</h2>
-<section id="are-the-worlds-regions-close-to-meeting-30-marine-protection-set-for-2030" class="level3">
-<h3 class="anchored" data-anchor-id="are-the-worlds-regions-close-to-meeting-30-marine-protection-set-for-2030">“Are the world’s regions close to meeting 30% marine protection set for 2030?”</h3>
+<section id="research-question" class="level1">
+<h1>Research Question</h1>
+<p><strong><em>“Are the world’s regions close to meeting 30% marine protection set for 2030?”</em></strong></p>
 <p>To answer this research question, this project investigates:</p>
 <ul>
 <li>whether any regions are near the 30% target.</li>
-</ul>
-<!-- -->
-<ul>
 <li>how marine protection has changed across regions between 2013-2025.</li>
 </ul>
-<p>This will allow a pattern analysis over time and differences between regions.</p>
-<p><strong>Note</strong>: This project will also suggest possible explnations for the findings. These are not conclusive, and are only inferential answers.</p>
+<p>This will allow an analysis of the pattern over time and differences between regions.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This project will also suggest possible explanations for the findings. These are not conclusive, and are only inferential answers.</p>
+</div>
+</div>
 </section>
-</section>
-<section id="coding" class="level2">
-<h2 class="anchored" data-anchor-id="coding">Coding</h2>
-<section id="data-preparation" class="level3">
-<h3 class="anchored" data-anchor-id="data-preparation">Data Preparation</h3>
+<section id="coding" class="level1">
+<h1>Coding</h1>
+<section id="data-preparation" class="level2">
+<h2 class="anchored" data-anchor-id="data-preparation">Data Preparation</h2>
 <ol type="1">
 <li><p>Load packages required</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># after "install.packages", load the required packages</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"tidyverse"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'tidyverse' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'ggplot2' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'tibble' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'tidyr' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'readr' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'purrr' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'dplyr' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'stringr' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'forcats' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'lubridate' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
-✔ dplyr     1.2.1     ✔ readr     2.2.0
-✔ forcats   1.0.1     ✔ stringr   1.6.0
-✔ ggplot2   4.0.5     ✔ tibble    3.3.1
-✔ lubridate 1.9.5     ✔ tidyr     1.3.2
-✔ purrr     1.2.2     
-── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
-✖ dplyr::filter() masks stats::filter()
-✖ dplyr::lag()    masks stats::lag()
-ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors</code></pre>
-</div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"janitor"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'janitor' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>
-Attaching package: 'janitor'
-
-The following objects are masked from 'package:stats':
-
-    chisq.test, fisher.test</code></pre>
-</div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"ggplot2"</span>)</span>
-<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"plotly"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-stderr">
-<pre><code>Warning: package 'plotly' was built under R version 4.6.2</code></pre>
-</div>
-<div class="cell-output cell-output-stderr">
-<pre><code>
-Attaching package: 'plotly'
-
-The following object is masked from 'package:ggplot2':
-
-    last_plot
-
-The following object is masked from 'package:stats':
-
-    filter
-
-The following object is masked from 'package:graphics':
-
-    layout</code></pre>
-</div>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"tidyverse"</span>)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"janitor"</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"ggplot2"</span>)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"plotly"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div></li>
 <li><p>Add and view data</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># load in the data</span></span>
-<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>MPA <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"marine-protected-areas.csv"</span>)</span>
-<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a><span class="co"># view the data</span></span>
-<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(MPA)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># load in the data</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>MPA <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"marine-protected-areas.csv"</span>)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co"># view the data</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(MPA)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>   Entity Code Year Marine.protected.areas....of.territorial.waters.
 1 Albania  ALB 2013                                              1.4
@@ -263,45 +253,45 @@ The following object is masked from 'package:graphics':
 </div></li>
 <li><p>Clean the data</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># cleaning data using "janitor" package as the headings have spaces</span></span>
-<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>cleanMPA <span class="ot">&lt;-</span> <span class="fu">clean_names</span>(MPA)</span>
-<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a><span class="co"># right now, the data includes 187 countries, I will only be using regions to reduce complexity</span></span>
-<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a><span class="co"># the database has already created a regional entity, these have "(WB)" which will be selected</span></span>
-<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a><span class="co"># as this data also looks at global targets, the database has also already a "World" entity, which we will also select </span></span>
-<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a>regionalMPA <span class="ot">&lt;-</span> cleanMPA <span class="sc">%&gt;%</span></span>
-<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="fu">grepl</span>(<span class="st">"(WB)"</span>, entity) <span class="sc">|</span> entity <span class="sc">==</span> <span class="st">"World"</span>)</span>
-<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb21-10"><a href="#cb21-10" aria-hidden="true" tabindex="-1"></a><span class="co"># now, we will also be cleaning the data again to remove "(WB)"</span></span>
-<span id="cb21-11"><a href="#cb21-11" aria-hidden="true" tabindex="-1"></a>regionalMPA<span class="sc">$</span>entity <span class="ot">&lt;-</span> <span class="fu">gsub</span>(<span class="st">"</span><span class="sc">\\</span><span class="st">s*</span><span class="sc">\\</span><span class="st">(WB</span><span class="sc">\\</span><span class="st">)$"</span>, <span class="st">""</span>, regionalMPA<span class="sc">$</span>entity)</span>
-<span id="cb21-12"><a href="#cb21-12" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb21-13"><a href="#cb21-13" aria-hidden="true" tabindex="-1"></a><span class="co"># the data currently does not see year as a factor</span></span>
-<span id="cb21-14"><a href="#cb21-14" aria-hidden="true" tabindex="-1"></a>regionalMPA<span class="sc">$</span>year <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(regionalMPA<span class="sc">$</span>year)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># cleaning data using "janitor" package as the headings have spaces</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>cleanMPA <span class="ot">&lt;-</span> <span class="fu">clean_names</span>(MPA)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co"># right now, the data includes 187 countries, I will only be using regions to reduce complexity</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co"># the database has already created a regional entity, these have "(WB)" which will be selected</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="co"># as this data also looks at global targets, the database has also already a "World" entity, which we will also select </span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>regionalMPA <span class="ot">&lt;-</span> cleanMPA <span class="sc">%&gt;%</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(<span class="fu">grepl</span>(<span class="st">"(WB)"</span>, entity) <span class="sc">|</span> entity <span class="sc">==</span> <span class="st">"World"</span>)</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="co"># now, we will also be cleaning the data again to remove "(WB)"</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>regionalMPA<span class="sc">$</span>entity <span class="ot">&lt;-</span> <span class="fu">gsub</span>(<span class="st">"</span><span class="sc">\\</span><span class="st">s*</span><span class="sc">\\</span><span class="st">(WB</span><span class="sc">\\</span><span class="st">)$"</span>, <span class="st">""</span>, regionalMPA<span class="sc">$</span>entity)</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co"># the data currently does not see year as a factor</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>regionalMPA<span class="sc">$</span>year <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(regionalMPA<span class="sc">$</span>year)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div></li>
 </ol>
 </section>
-<section id="initial-visualisation-and-amendments" class="level3">
-<h3 class="anchored" data-anchor-id="initial-visualisation-and-amendments">Initial Visualisation and Amendments</h3>
+<section id="initial-visualisation-and-amendments" class="level2">
+<h2 class="anchored" data-anchor-id="initial-visualisation-and-amendments">Initial Visualisation and Amendments</h2>
 <ol start="5" type="1">
 <li><p>Initial Plot</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>initialplot <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(regionalMPA,</span>
-<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>                      <span class="fu">aes</span>(<span class="at">x =</span> year,</span>
-<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>                          <span class="at">y =</span> marine_protected_areas_of_territorial_waters,</span>
-<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group =</span> entity,</span>
-<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>                          <span class="at">text =</span> entity)) <span class="sc">+</span></span>
-<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">linetype =</span> <span class="st">"solid"</span>, <span class="at">linewidth =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
-<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
-<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">"segment"</span>, </span>
-<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>           <span class="at">x =</span> <span class="dv">1</span>, <span class="at">xend =</span> <span class="dv">13</span>,</span>
-<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>           <span class="at">y =</span> <span class="dv">30</span>, <span class="at">yend =</span> <span class="dv">30</span>,</span>
-<span id="cb22-11"><a href="#cb22-11" aria-hidden="true" tabindex="-1"></a>           <span class="at">color =</span> <span class="st">"blue"</span>, <span class="at">linetype =</span> <span class="st">"22"</span>) <span class="sc">+</span></span>
-<span id="cb22-12"><a href="#cb22-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Marine Protected Areas for Global Regions"</span>,</span>
-<span id="cb22-13"><a href="#cb22-13" aria-hidden="true" tabindex="-1"></a>       <span class="at">subtitle =</span> <span class="st">"Share of Territorial Waters Protected (%) between 2013-2025 Against Global Target"</span>,</span>
-<span id="cb22-14"><a href="#cb22-14" aria-hidden="true" tabindex="-1"></a>       <span class="at">x =</span> <span class="st">"Years"</span>,</span>
-<span id="cb22-15"><a href="#cb22-15" aria-hidden="true" tabindex="-1"></a>       <span class="at">y =</span> <span class="st">"Marine Protected Areas (%)"</span>)</span>
-<span id="cb22-16"><a href="#cb22-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb22-17"><a href="#cb22-17" aria-hidden="true" tabindex="-1"></a>initialplot</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>initialplot <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(regionalMPA,</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>                      <span class="fu">aes</span>(<span class="at">x =</span> year,</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>                          <span class="at">y =</span> marine_protected_areas_of_territorial_waters,</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group =</span> entity,</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>                          <span class="at">text =</span> entity)) <span class="sc">+</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">linetype =</span> <span class="st">"solid"</span>, <span class="at">linewidth =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">"segment"</span>, </span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>           <span class="at">x =</span> <span class="dv">1</span>, <span class="at">xend =</span> <span class="dv">13</span>,</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>           <span class="at">y =</span> <span class="dv">30</span>, <span class="at">yend =</span> <span class="dv">30</span>,</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>           <span class="at">color =</span> <span class="st">"blue"</span>, <span class="at">linetype =</span> <span class="st">"22"</span>) <span class="sc">+</span></span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Marine Protected Areas for Global Regions"</span>,</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>       <span class="at">subtitle =</span> <span class="st">"Share of Territorial Waters Protected (%) between 2013-2025 Against Global Target"</span>,</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>       <span class="at">x =</span> <span class="st">"Years"</span>,</span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>       <span class="at">y =</span> <span class="st">"Marine Protected Areas (%)"</span>)</span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>initialplot</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -317,28 +307,28 @@ The following object is masked from 'package:graphics':
 <li><p>Visual issues: title is not central, no key to distinguish the datas, no background</p></li>
 </ul>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Firstly, we will take care of the functional issues outlined</span></span>
-<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a><span class="co"># I want to make sure you can see all of the Y-axis numbers and make the plot start at x = 2013 and y = 0</span></span>
-<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments <span class="ot">&lt;-</span> initialplot <span class="sc">+</span></span>
-<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">36</span>),</span>
-<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>                    <span class="at">breaks =</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">36</span>, <span class="at">by =</span> <span class="dv">2</span>),</span>
-<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>                    <span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">mult =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fl">0.02</span>))) <span class="sc">+</span></span>
-<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_discrete</span>(<span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">add =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">4</span>)))</span>
-<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-12"><a href="#cb23-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Another functional issue, is the lack of a key to identify regions and World</span></span>
-<span id="cb23-13"><a href="#cb23-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-14"><a href="#cb23-14" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments2 <span class="ot">&lt;-</span> MPAPlotAmendments <span class="sc">+</span></span>
-<span id="cb23-15"><a href="#cb23-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> <span class="sc">~</span> <span class="fu">filter</span>(.x, year <span class="sc">==</span> <span class="st">"2025"</span>),</span>
-<span id="cb23-16"><a href="#cb23-16" aria-hidden="true" tabindex="-1"></a>            <span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">ifelse</span>(entity <span class="sc">==</span> <span class="st">"Middle East, North Africa, Afghanistan and Pakistan"</span>,</span>
-<span id="cb23-17"><a href="#cb23-17" aria-hidden="true" tabindex="-1"></a>                               stringr<span class="sc">::</span><span class="fu">str_wrap</span>(entity, <span class="at">width =</span> <span class="dv">25</span>), entity)), <span class="co">#wanted to wrap this longer label</span></span>
-<span id="cb23-18"><a href="#cb23-18" aria-hidden="true" tabindex="-1"></a>            <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">nudge_x =</span> <span class="fl">0.15</span>, <span class="at">size =</span> <span class="dv">3</span>, <span class="at">lineheight =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
-<span id="cb23-19"><a href="#cb23-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">"text"</span>, <span class="at">x =</span> <span class="fl">13.15</span>, <span class="at">y =</span> <span class="dv">30</span>, <span class="at">label =</span> <span class="st">"Global Target: 30% by 2030"</span>,</span>
-<span id="cb23-20"><a href="#cb23-20" aria-hidden="true" tabindex="-1"></a>           <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="dv">3</span>, <span class="at">color =</span> <span class="st">"blue"</span>) </span>
-<span id="cb23-21"><a href="#cb23-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb23-22"><a href="#cb23-22" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments2</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Firstly, we will take care of the functional issues outlined</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="co"># I want to make sure you can see all of the Y-axis numbers and make the plot start at x = 2013 and y = 0</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments <span class="ot">&lt;-</span> initialplot <span class="sc">+</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">36</span>),</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>                    <span class="at">breaks =</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">36</span>, <span class="at">by =</span> <span class="dv">2</span>),</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>                    <span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">mult =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fl">0.02</span>))) <span class="sc">+</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_discrete</span>(<span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">add =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">4</span>)))</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Another functional issue, is the lack of a key to identify regions and World</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments2 <span class="ot">&lt;-</span> MPAPlotAmendments <span class="sc">+</span></span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> <span class="sc">~</span> <span class="fu">filter</span>(.x, year <span class="sc">==</span> <span class="st">"2025"</span>),</span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a>            <span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">ifelse</span>(entity <span class="sc">==</span> <span class="st">"Middle East, North Africa, Afghanistan and Pakistan"</span>,</span>
+<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a>                               stringr<span class="sc">::</span><span class="fu">str_wrap</span>(entity, <span class="at">width =</span> <span class="dv">25</span>), entity)), <span class="co">#wanted to wrap this longer label</span></span>
+<span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a>            <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">nudge_x =</span> <span class="fl">0.15</span>, <span class="at">size =</span> <span class="dv">3</span>, <span class="at">lineheight =</span> <span class="fl">0.9</span>) <span class="sc">+</span></span>
+<span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">annotate</span>(<span class="st">"text"</span>, <span class="at">x =</span> <span class="fl">13.15</span>, <span class="at">y =</span> <span class="dv">30</span>, <span class="at">label =</span> <span class="st">"Global Target: 30% by 2030"</span>,</span>
+<span id="cb6-20"><a href="#cb6-20" aria-hidden="true" tabindex="-1"></a>           <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">size =</span> <span class="dv">3</span>, <span class="at">color =</span> <span class="st">"blue"</span>) </span>
+<span id="cb6-21"><a href="#cb6-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-22"><a href="#cb6-22" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments2</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -348,21 +338,21 @@ The following object is masked from 'package:graphics':
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Now, I want to focus on the visual issues</span></span>
-<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a><span class="co"># I will add colour and make the "World" database bigger</span></span>
-<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a><span class="co"># first, will need to make world different to the regio</span></span>
-<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>regions <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(<span class="fu">unique</span>(regionalMPA<span class="sc">$</span>entity), <span class="st">"World"</span>)</span>
-<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments3 <span class="ot">&lt;-</span> MPAPlotAmendments2 <span class="sc">+</span></span>
-<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">aes</span>(<span class="at">colour =</span> entity) <span class="sc">+</span></span>
-<span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">data =</span> <span class="sc">~</span> <span class="fu">filter</span>(.x, entity <span class="sc">==</span> <span class="st">"World"</span>), <span class="at">colour =</span> <span class="st">"black"</span>, </span>
-<span id="cb24-11"><a href="#cb24-11" aria-hidden="true" tabindex="-1"></a>            <span class="at">linewidth =</span> <span class="fl">1.8</span>, <span class="at">linetype =</span> <span class="st">"solid"</span>) <span class="sc">+</span></span>
-<span id="cb24-12"><a href="#cb24-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> <span class="sc">~</span> <span class="fu">filter</span>(.x, entity <span class="sc">==</span> <span class="st">"World"</span>), <span class="at">colour =</span> <span class="st">"black"</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
-<span id="cb24-13"><a href="#cb24-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="fu">setNames</span>(scales<span class="sc">::</span><span class="fu">hue_pal</span>()(<span class="fu">length</span>(regions)), regions), <span class="st">"World"</span> <span class="ot">=</span> <span class="st">"black"</span>))</span>
-<span id="cb24-14"><a href="#cb24-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb24-15"><a href="#cb24-15" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments3</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Now, I want to focus on the visual issues</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="co"># I will add colour and make the "World" database bigger</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co"># first, will need to make world different to the regio</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>regions <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(<span class="fu">unique</span>(regionalMPA<span class="sc">$</span>entity), <span class="st">"World"</span>)</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments3 <span class="ot">&lt;-</span> MPAPlotAmendments2 <span class="sc">+</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">aes</span>(<span class="at">colour =</span> entity) <span class="sc">+</span></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">data =</span> <span class="sc">~</span> <span class="fu">filter</span>(.x, entity <span class="sc">==</span> <span class="st">"World"</span>), <span class="at">colour =</span> <span class="st">"black"</span>, </span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>            <span class="at">linewidth =</span> <span class="fl">1.8</span>, <span class="at">linetype =</span> <span class="st">"solid"</span>) <span class="sc">+</span></span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">data =</span> <span class="sc">~</span> <span class="fu">filter</span>(.x, entity <span class="sc">==</span> <span class="st">"World"</span>), <span class="at">colour =</span> <span class="st">"black"</span>, <span class="at">size =</span> <span class="dv">3</span>) <span class="sc">+</span></span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_colour_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="fu">setNames</span>(scales<span class="sc">::</span><span class="fu">hue_pal</span>()(<span class="fu">length</span>(regions)), regions), <span class="st">"World"</span> <span class="ot">=</span> <span class="st">"black"</span>))</span>
+<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a>MPAPlotAmendments3</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -370,81 +360,93 @@ The following object is masked from 'package:graphics':
 </figure>
 </div>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Now i want to make my background and title central</span></span>
-<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>MarineTheme <span class="ot">&lt;-</span> <span class="fu">theme</span>(</span>
-<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">16</span>, <span class="at">face =</span> <span class="st">"bold"</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>),</span>
-<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">10</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>),</span>
-<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">"#DCEEF8"</span>, <span class="at">colour =</span> <span class="cn">NA</span>),</span>
-<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">panel.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">"#F7FBFD"</span>, <span class="at">colour =</span> <span class="cn">NA</span>), </span>
-<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">panel.grid =</span> <span class="fu">element_blank</span>(),</span>
-<span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">legend.position =</span> <span class="st">"none"</span></span>
-<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Now i want to make my background and title central</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>MarineTheme <span class="ot">&lt;-</span> <span class="fu">theme</span>(</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">16</span>, <span class="at">face =</span> <span class="st">"bold"</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>),</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">10</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>),</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">plot.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">"#DCEEF8"</span>, <span class="at">colour =</span> <span class="cn">NA</span>),</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">panel.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">"#F7FBFD"</span>, <span class="at">colour =</span> <span class="cn">NA</span>), </span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">panel.grid =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">legend.position =</span> <span class="st">"none"</span></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div></li>
 </ol>
 </section>
 </section>
-<section id="final-visualisation" class="level2">
-<h2 class="anchored" data-anchor-id="final-visualisation">Final Visualisation</h2>
+<section id="final-visualisation" class="level1">
+<h1>Final Visualisation</h1>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>finalPlot <span class="ot">&lt;-</span> <span class="fu">ggplotly</span>(MPAPlotAmendments3 <span class="sc">+</span></span>
-<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>                        <span class="fu">aes</span>(<span class="at">text =</span> <span class="fu">paste0</span>(entity, <span class="st">"&lt;br&gt;"</span>, year, <span class="st">": "</span>,</span>
-<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>                                          <span class="fu">round</span>(marine_protected_areas_of_territorial_waters, <span class="dv">1</span>), <span class="st">"%"</span>)) <span class="sc">+</span></span>
-<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>                        MarineTheme, </span>
-<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>                      <span class="at">tooltip =</span> <span class="st">"text"</span>) <span class="sc">%&gt;%</span> </span>
-<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">style</span>(<span class="at">textposition =</span> <span class="st">"middle right"</span>) <span class="sc">%&gt;%</span></span>
-<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">layout</span>(<span class="at">title =</span> <span class="fu">list</span>(<span class="at">text =</span> <span class="st">"&lt;b&gt;Marine Protected Areas for Global Regions&lt;/b&gt;&lt;br&gt;&lt;sup&gt;Share of Territorial Waters Protected (%) between 2013-2025, against 2030's Global Target&lt;/sup&gt;"</span>,</span>
-<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">x =</span> <span class="fl">0.5</span>, <span class="at">xanchor =</span> <span class="st">"center"</span>),</span>
-<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">margin =</span> <span class="fu">list</span>(<span class="at">t =</span> <span class="dv">90</span>))</span>
-<span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb26-11"><a href="#cb26-11" aria-hidden="true" tabindex="-1"></a>finalPlot</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>finalPlot <span class="ot">&lt;-</span> <span class="fu">ggplotly</span>(MPAPlotAmendments3 <span class="sc">+</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>                        <span class="fu">aes</span>(<span class="at">text =</span> <span class="fu">paste0</span>(entity, <span class="st">"&lt;br&gt;"</span>, year, <span class="st">": "</span>,</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>                                          <span class="fu">round</span>(marine_protected_areas_of_territorial_waters, <span class="dv">1</span>), <span class="st">"%"</span>)) <span class="sc">+</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>                        MarineTheme, </span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>                      <span class="at">tooltip =</span> <span class="st">"text"</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">style</span>(<span class="at">textposition =</span> <span class="st">"middle right"</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">layout</span>(<span class="at">title =</span> <span class="fu">list</span>(<span class="at">text =</span> <span class="st">"&lt;b&gt;Marine Protected Areas for Global Regions&lt;/b&gt;&lt;br&gt;&lt;sup&gt;Share of Territorial Waters Protected (%) between 2013-2025, against 2030's Global Target&lt;/sup&gt;"</span>,</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">x =</span> <span class="fl">0.5</span>, <span class="at">xanchor =</span> <span class="st">"center"</span>),</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">margin =</span> <span class="fu">list</span>(<span class="at">t =</span> <span class="dv">90</span>))</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>finalPlot</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div class="plotly html-widget html-fill-item" id="htmlwidget-9ce69dbfbea76d81d12b" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-9ce69dbfbea76d81d12b">{"x":{"data":[{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[10.700951999999999,14.482317,13.344360999999999,14.597954,14.577764500000001,14.661763000000001,14.758081000000001,14.703609,15.692548,15.692548,15.777569,15.978222000000001,24.083483000000001],"text":["East Asia and Pacific<br>2013: 10.7%","East Asia and Pacific<br>2014: 14.5%","East Asia and Pacific<br>2015: 13.3%","East Asia and Pacific<br>2016: 14.6%","East Asia and Pacific<br>2017: 14.6%","East Asia and Pacific<br>2018: 14.7%","East Asia and Pacific<br>2019: 14.8%","East Asia and Pacific<br>2020: 14.7%","East Asia and Pacific<br>2021: 15.7%","East Asia and Pacific<br>2022: 15.7%","East Asia and Pacific<br>2023: 15.8%","East Asia and Pacific<br>2024: 16%","East Asia and Pacific<br>2025: 24.1%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(248,118,109,1)","dash":"solid"},"hoveron":"points","name":"East Asia and Pacific","legendgroup":"East Asia and Pacific","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(248,118,109,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(248,118,109,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[4.0011362999999998,4.3759236000000001,4.5632663000000004,5.3769616999999998,6.5745554000000004,6.9490660000000002,7.2746405999999997,8.0048720000000007,8.5028319999999997,8.5073150000000002,8.0896609999999995,8.2813239999999997,8.6679510000000004],"text":["Europe and Central Asia<br>2013: 4%","Europe and Central Asia<br>2014: 4.4%","Europe and Central Asia<br>2015: 4.6%","Europe and Central Asia<br>2016: 5.4%","Europe and Central Asia<br>2017: 6.6%","Europe and Central Asia<br>2018: 6.9%","Europe and Central Asia<br>2019: 7.3%","Europe and Central Asia<br>2020: 8%","Europe and Central Asia<br>2021: 8.5%","Europe and Central Asia<br>2022: 8.5%","Europe and Central Asia<br>2023: 8.1%","Europe and Central Asia<br>2024: 8.3%","Europe and Central Asia<br>2025: 8.7%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(196,154,0,1)","dash":"solid"},"hoveron":"points","name":"Europe and Central Asia","legendgroup":"Europe and Central Asia","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(196,154,0,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(196,154,0,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[2.9364072999999999,3.2497509999999998,2.9741879,7.9129630000000004,8.5034310000000009,16.502983,19.363726,19.588004999999999,19.84761,21.273630000000001,21.271205999999999,22.23509,22.236709999999999],"text":["Latin America and Caribbean<br>2013: 2.9%","Latin America and Caribbean<br>2014: 3.2%","Latin America and Caribbean<br>2015: 3%","Latin America and Caribbean<br>2016: 7.9%","Latin America and Caribbean<br>2017: 8.5%","Latin America and Caribbean<br>2018: 16.5%","Latin America and Caribbean<br>2019: 19.4%","Latin America and Caribbean<br>2020: 19.6%","Latin America and Caribbean<br>2021: 19.8%","Latin America and Caribbean<br>2022: 21.3%","Latin America and Caribbean<br>2023: 21.3%","Latin America and Caribbean<br>2024: 22.2%","Latin America and Caribbean<br>2025: 22.2%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(83,180,0,1)","dash":"solid"},"hoveron":"points","name":"Latin America and Caribbean","legendgroup":"Latin America and Caribbean","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(83,180,0,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(83,180,0,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[1.0638885,1.1264219,1.1051743000000001,1.0604309000000001,1.1385297000000001,1.2627813000000001,1.2822758999999999,1.3268344000000001,1.3618083000000001,1.411089,1.4355230000000001,4.2474666000000001,4.2857924000000001],"text":["Middle East, North Africa, Afghanistan and Pakistan<br>2013: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2014: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2015: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2016: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2017: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2018: 1.3%","Middle East, North Africa, Afghanistan and Pakistan<br>2019: 1.3%","Middle East, North Africa, Afghanistan and Pakistan<br>2020: 1.3%","Middle East, North Africa, Afghanistan and Pakistan<br>2021: 1.4%","Middle East, North Africa, Afghanistan and Pakistan<br>2022: 1.4%","Middle East, North Africa, Afghanistan and Pakistan<br>2023: 1.4%","Middle East, North Africa, Afghanistan and Pakistan<br>2024: 4.2%","Middle East, North Africa, Afghanistan and Pakistan<br>2025: 4.3%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(0,192,148,1)","dash":"solid"},"hoveron":"points","name":"Middle East, North Africa, Afghanistan and Pakistan","legendgroup":"Middle East, North Africa, Afghanistan and Pakistan","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(0,192,148,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,192,148,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[8.0607530000000001,6.6036999999999999,16.49203,24.301832000000001,24.243549999999999,25.074912999999999,25.152221999999998,25.199065999999998,14.513813000000001,14.591122,14.649404000000001,14.629775,14.629775],"text":["North America<br>2013: 8.1%","North America<br>2014: 6.6%","North America<br>2015: 16.5%","North America<br>2016: 24.3%","North America<br>2017: 24.2%","North America<br>2018: 25.1%","North America<br>2019: 25.2%","North America<br>2020: 25.2%","North America<br>2021: 14.5%","North America<br>2022: 14.6%","North America<br>2023: 14.6%","North America<br>2024: 14.6%","North America<br>2025: 14.6%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(0,182,235,1)","dash":"solid"},"hoveron":"points","name":"North America","legendgroup":"North America","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(0,182,235,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,182,235,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[0.21646212000000001,0.25255048000000002,0.25255048000000002,0.25255048000000002,0.25255048000000002,0.27655137000000002,0.27655137000000002,0.27655137000000002,0.27655137000000002,0.27655137000000002,0.33377810000000002,0.39367493999999997,0.43468364999999998],"text":["South Asia<br>2013: 0.2%","South Asia<br>2014: 0.3%","South Asia<br>2015: 0.3%","South Asia<br>2016: 0.3%","South Asia<br>2017: 0.3%","South Asia<br>2018: 0.3%","South Asia<br>2019: 0.3%","South Asia<br>2020: 0.3%","South Asia<br>2021: 0.3%","South Asia<br>2022: 0.3%","South Asia<br>2023: 0.3%","South Asia<br>2024: 0.4%","South Asia<br>2025: 0.4%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(165,138,255,1)","dash":"solid"},"hoveron":"points","name":"South Asia","legendgroup":"South Asia","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(165,138,255,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(165,138,255,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[2.2637214999999999,2.2806763999999999,2.2955185999999999,2.3849049999999998,2.9402341999999999,2.9290316000000001,4.8971970000000002,7.0148044000000001,7.0410630000000003,7.0400895999999999,7.0400895999999999,7.0221434,7.0777025],"text":["Sub-Saharan Africa<br>2013: 2.3%","Sub-Saharan Africa<br>2014: 2.3%","Sub-Saharan Africa<br>2015: 2.3%","Sub-Saharan Africa<br>2016: 2.4%","Sub-Saharan Africa<br>2017: 2.9%","Sub-Saharan Africa<br>2018: 2.9%","Sub-Saharan Africa<br>2019: 4.9%","Sub-Saharan Africa<br>2020: 7%","Sub-Saharan Africa<br>2021: 7%","Sub-Saharan Africa<br>2022: 7%","Sub-Saharan Africa<br>2023: 7%","Sub-Saharan Africa<br>2024: 7%","Sub-Saharan Africa<br>2025: 7.1%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(251,97,215,1)","dash":"solid"},"hoveron":"points","name":"Sub-Saharan Africa","legendgroup":"Sub-Saharan Africa","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(251,97,215,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(251,97,215,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[6.8289309999999999,8.2967005,9.0062080000000009,11.405332,11.719787,13.203227,13.882517999999999,14.212876,13.466414,13.704245,13.679682,14.014829000000001,17.464168999999998],"text":["World<br>2013: 6.8%","World<br>2014: 8.3%","World<br>2015: 9%","World<br>2016: 11.4%","World<br>2017: 11.7%","World<br>2018: 13.2%","World<br>2019: 13.9%","World<br>2020: 14.2%","World<br>2021: 13.5%","World<br>2022: 13.7%","World<br>2023: 13.7%","World<br>2024: 14%","World<br>2025: 17.5%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(0,0,0,1)","dash":"solid"},"hoveron":"points","name":"World","legendgroup":"World","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(0,0,0,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,0,0,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,13],"y":[30,30],"text":"","type":"scatter","mode":"lines","line":{"width":1.8897637795275593,"color":"rgba(0,0,255,1)","dash":"dash"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[24.083483000000001],"text":"East Asia and Pacific","hovertext":"East Asia and Pacific<br>2025: 24.1%","textfont":{"size":11.338582677165356,"color":"rgba(248,118,109,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"East Asia and Pacific","legendgroup":"East Asia and Pacific","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[8.6679510000000004],"text":"Europe and Central Asia","hovertext":"Europe and Central Asia<br>2025: 8.7%","textfont":{"size":11.338582677165356,"color":"rgba(196,154,0,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"Europe and Central Asia","legendgroup":"Europe and Central Asia","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[22.236709999999999],"text":"Latin America and Caribbean","hovertext":"Latin America and Caribbean<br>2025: 22.2%","textfont":{"size":11.338582677165356,"color":"rgba(83,180,0,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"Latin America and Caribbean","legendgroup":"Latin America and Caribbean","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[4.2857924000000001],"text":"Middle East, North<br />Africa, Afghanistan and<br />Pakistan","hovertext":"Middle East, North Africa, Afghanistan and Pakistan<br>2025: 4.3%","textfont":{"size":11.338582677165356,"color":"rgba(0,192,148,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"Middle East, North Africa, Afghanistan and Pakistan","legendgroup":"Middle East, North Africa, Afghanistan and Pakistan","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[14.629775],"text":"North America","hovertext":"North America<br>2025: 14.6%","textfont":{"size":11.338582677165356,"color":"rgba(0,182,235,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"North America","legendgroup":"North America","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[0.43468364999999998],"text":"South Asia","hovertext":"South Asia<br>2025: 0.4%","textfont":{"size":11.338582677165356,"color":"rgba(165,138,255,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"South Asia","legendgroup":"South Asia","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[7.0777025],"text":"Sub-Saharan Africa","hovertext":"Sub-Saharan Africa<br>2025: 7.1%","textfont":{"size":11.338582677165356,"color":"rgba(251,97,215,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"Sub-Saharan Africa","legendgroup":"Sub-Saharan Africa","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[17.464168999999998],"text":"World","hovertext":"World<br>2025: 17.5%","textfont":{"size":11.338582677165356,"color":"rgba(0,0,0,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"World","legendgroup":"World","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[30],"text":"Global Target: 30% by 2030","hovertext":"","textfont":{"size":11.338582677165356,"color":"rgba(0,0,255,1)"},"type":"scatter","mode":"text","hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[6.8289309999999999,8.2967005,9.0062080000000009,11.405332,11.719787,13.203227,13.882517999999999,14.212876,13.466414,13.704245,13.679682,14.014829000000001,17.464168999999998],"text":["World<br>2013: 6.8%","World<br>2014: 8.3%","World<br>2015: 9%","World<br>2016: 11.4%","World<br>2017: 11.7%","World<br>2018: 13.2%","World<br>2019: 13.9%","World<br>2020: 14.2%","World<br>2021: 13.5%","World<br>2022: 13.7%","World<br>2023: 13.7%","World<br>2024: 14%","World<br>2025: 17.5%"],"type":"scatter","mode":"lines+markers","line":{"width":6.8031496062992138,"color":"rgba(0,0,0,1)","dash":"solid"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(0,0,0,1)","opacity":1,"size":11.338582677165356,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,0,0,1)"}},"frame":null,"textposition":"middle right"}],"layout":{"margin":{"t":90,"r":7.3059360730593621,"b":37.260273972602747,"l":37.260273972602747},"plot_bgcolor":"rgba(247,251,253,1)","paper_bgcolor":"rgba(220,238,248,1)","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724},"title":{"text":"<b>Marine Protected Areas for Global Regions<\/b><br><sup>Share of Territorial Waters Protected (%) between 2013-2025, against 2030's Global Target<\/sup>","font":{"color":"rgba(0,0,0,1)","family":"","size":21.253632212536321},"x":0.5,"xref":"paper","xanchor":"center"},"xaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[1,17],"tickmode":"array","ticktext":["2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"],"tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13],"categoryorder":"array","categoryarray":["2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"],"nticks":null,"ticks":"outside","tickcolor":"rgba(51,51,51,1)","ticklen":3.6529680365296811,"tickwidth":0.66417600664176002,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":false,"gridcolor":null,"gridwidth":0,"zeroline":false,"anchor":"y","title":{"text":"Years","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"yaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[0,36.719999999999999],"tickmode":"array","ticktext":["0","2","4","6","8","10","12","14","16","18","20","22","24","26","28","30","32","34","36"],"tickvals":[0,2,4,6,8,10,12,14,16,18,20,22,24,26.000000000000004,28,30,32,34,36],"categoryorder":"array","categoryarray":["0","2","4","6","8","10","12","14","16","18","20","22","24","26","28","30","32","34","36"],"nticks":null,"ticks":"outside","tickcolor":"rgba(51,51,51,1)","ticklen":3.6529680365296811,"tickwidth":0.66417600664176002,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":false,"gridcolor":null,"gridwidth":0,"zeroline":false,"anchor":"x","title":{"text":"Marine Protected Areas (%)","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"shapes":[],"showlegend":false,"legend":{"bgcolor":"rgba(255,255,255,1)","bordercolor":"transparent","borderwidth":1.8897637795275593,"font":{"color":"rgba(0,0,0,1)","family":"","size":11.68949771689498}},"hovermode":"closest","barmode":"relative"},"config":{"doubleClick":"reset","modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"source":"A","attrs":{"3ad46b344e85":{"text":{},"colour":{},"x":{},"y":{},"type":"scatter"},"3ad47325380":{"text":{},"colour":{},"x":{},"y":{}},"3ad459ee7995":{"x":{},"xend":{},"y":{},"yend":{}},"3ad4457b6625":{"text":{},"colour":{},"x":{},"y":{},"label":{}},"3ad4284621f2":{"x":{},"y":{}},"3ad42f72275a":{"text":{},"colour":{},"x":{},"y":{}},"3ad46e9f1b48":{"text":{},"colour":{},"x":{},"y":{}}},"cur_data":"3ad46b344e85","visdat":{"3ad46b344e85":["function (y) ","x"],"3ad47325380":["function (y) ","x"],"3ad459ee7995":["function (y) ","x"],"3ad4457b6625":["function (y) ","x"],"3ad4284621f2":["function (y) ","x"],"3ad42f72275a":["function (y) ","x"],"3ad46e9f1b48":["function (y) ","x"]},"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<div class="plotly html-widget html-fill-item" id="htmlwidget-9ddd9dfcbca2743e68ca" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-9ddd9dfcbca2743e68ca">{"x":{"data":[{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[10.700951999999999,14.482317,13.344360999999999,14.597954,14.577764500000001,14.661763000000001,14.758081000000001,14.703609,15.692548,15.692548,15.777569,15.978222000000001,24.083483000000001],"text":["East Asia and Pacific<br>2013: 10.7%","East Asia and Pacific<br>2014: 14.5%","East Asia and Pacific<br>2015: 13.3%","East Asia and Pacific<br>2016: 14.6%","East Asia and Pacific<br>2017: 14.6%","East Asia and Pacific<br>2018: 14.7%","East Asia and Pacific<br>2019: 14.8%","East Asia and Pacific<br>2020: 14.7%","East Asia and Pacific<br>2021: 15.7%","East Asia and Pacific<br>2022: 15.7%","East Asia and Pacific<br>2023: 15.8%","East Asia and Pacific<br>2024: 16%","East Asia and Pacific<br>2025: 24.1%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(248,118,109,1)","dash":"solid"},"hoveron":"points","name":"East Asia and Pacific","legendgroup":"East Asia and Pacific","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(248,118,109,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(248,118,109,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[4.0011362999999998,4.3759236000000001,4.5632663000000004,5.3769616999999998,6.5745554000000004,6.9490660000000002,7.2746405999999997,8.0048720000000007,8.5028319999999997,8.5073150000000002,8.0896609999999995,8.2813239999999997,8.6679510000000004],"text":["Europe and Central Asia<br>2013: 4%","Europe and Central Asia<br>2014: 4.4%","Europe and Central Asia<br>2015: 4.6%","Europe and Central Asia<br>2016: 5.4%","Europe and Central Asia<br>2017: 6.6%","Europe and Central Asia<br>2018: 6.9%","Europe and Central Asia<br>2019: 7.3%","Europe and Central Asia<br>2020: 8%","Europe and Central Asia<br>2021: 8.5%","Europe and Central Asia<br>2022: 8.5%","Europe and Central Asia<br>2023: 8.1%","Europe and Central Asia<br>2024: 8.3%","Europe and Central Asia<br>2025: 8.7%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(196,154,0,1)","dash":"solid"},"hoveron":"points","name":"Europe and Central Asia","legendgroup":"Europe and Central Asia","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(196,154,0,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(196,154,0,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[2.9364072999999999,3.2497509999999998,2.9741879,7.9129630000000004,8.5034310000000009,16.502983,19.363726,19.588004999999999,19.84761,21.273630000000001,21.271205999999999,22.23509,22.236709999999999],"text":["Latin America and Caribbean<br>2013: 2.9%","Latin America and Caribbean<br>2014: 3.2%","Latin America and Caribbean<br>2015: 3%","Latin America and Caribbean<br>2016: 7.9%","Latin America and Caribbean<br>2017: 8.5%","Latin America and Caribbean<br>2018: 16.5%","Latin America and Caribbean<br>2019: 19.4%","Latin America and Caribbean<br>2020: 19.6%","Latin America and Caribbean<br>2021: 19.8%","Latin America and Caribbean<br>2022: 21.3%","Latin America and Caribbean<br>2023: 21.3%","Latin America and Caribbean<br>2024: 22.2%","Latin America and Caribbean<br>2025: 22.2%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(83,180,0,1)","dash":"solid"},"hoveron":"points","name":"Latin America and Caribbean","legendgroup":"Latin America and Caribbean","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(83,180,0,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(83,180,0,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[1.0638885,1.1264219,1.1051743000000001,1.0604309000000001,1.1385297000000001,1.2627813000000001,1.2822758999999999,1.3268344000000001,1.3618083000000001,1.411089,1.4355230000000001,4.2474666000000001,4.2857924000000001],"text":["Middle East, North Africa, Afghanistan and Pakistan<br>2013: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2014: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2015: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2016: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2017: 1.1%","Middle East, North Africa, Afghanistan and Pakistan<br>2018: 1.3%","Middle East, North Africa, Afghanistan and Pakistan<br>2019: 1.3%","Middle East, North Africa, Afghanistan and Pakistan<br>2020: 1.3%","Middle East, North Africa, Afghanistan and Pakistan<br>2021: 1.4%","Middle East, North Africa, Afghanistan and Pakistan<br>2022: 1.4%","Middle East, North Africa, Afghanistan and Pakistan<br>2023: 1.4%","Middle East, North Africa, Afghanistan and Pakistan<br>2024: 4.2%","Middle East, North Africa, Afghanistan and Pakistan<br>2025: 4.3%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(0,192,148,1)","dash":"solid"},"hoveron":"points","name":"Middle East, North Africa, Afghanistan and Pakistan","legendgroup":"Middle East, North Africa, Afghanistan and Pakistan","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(0,192,148,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,192,148,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[8.0607530000000001,6.6036999999999999,16.49203,24.301832000000001,24.243549999999999,25.074912999999999,25.152221999999998,25.199065999999998,14.513813000000001,14.591122,14.649404000000001,14.629775,14.629775],"text":["North America<br>2013: 8.1%","North America<br>2014: 6.6%","North America<br>2015: 16.5%","North America<br>2016: 24.3%","North America<br>2017: 24.2%","North America<br>2018: 25.1%","North America<br>2019: 25.2%","North America<br>2020: 25.2%","North America<br>2021: 14.5%","North America<br>2022: 14.6%","North America<br>2023: 14.6%","North America<br>2024: 14.6%","North America<br>2025: 14.6%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(0,182,235,1)","dash":"solid"},"hoveron":"points","name":"North America","legendgroup":"North America","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(0,182,235,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,182,235,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[0.21646212000000001,0.25255048000000002,0.25255048000000002,0.25255048000000002,0.25255048000000002,0.27655137000000002,0.27655137000000002,0.27655137000000002,0.27655137000000002,0.27655137000000002,0.33377810000000002,0.39367493999999997,0.43468364999999998],"text":["South Asia<br>2013: 0.2%","South Asia<br>2014: 0.3%","South Asia<br>2015: 0.3%","South Asia<br>2016: 0.3%","South Asia<br>2017: 0.3%","South Asia<br>2018: 0.3%","South Asia<br>2019: 0.3%","South Asia<br>2020: 0.3%","South Asia<br>2021: 0.3%","South Asia<br>2022: 0.3%","South Asia<br>2023: 0.3%","South Asia<br>2024: 0.4%","South Asia<br>2025: 0.4%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(165,138,255,1)","dash":"solid"},"hoveron":"points","name":"South Asia","legendgroup":"South Asia","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(165,138,255,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(165,138,255,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[2.2637214999999999,2.2806763999999999,2.2955185999999999,2.3849049999999998,2.9402341999999999,2.9290316000000001,4.8971970000000002,7.0148044000000001,7.0410630000000003,7.0400895999999999,7.0400895999999999,7.0221434,7.0777025],"text":["Sub-Saharan Africa<br>2013: 2.3%","Sub-Saharan Africa<br>2014: 2.3%","Sub-Saharan Africa<br>2015: 2.3%","Sub-Saharan Africa<br>2016: 2.4%","Sub-Saharan Africa<br>2017: 2.9%","Sub-Saharan Africa<br>2018: 2.9%","Sub-Saharan Africa<br>2019: 4.9%","Sub-Saharan Africa<br>2020: 7%","Sub-Saharan Africa<br>2021: 7%","Sub-Saharan Africa<br>2022: 7%","Sub-Saharan Africa<br>2023: 7%","Sub-Saharan Africa<br>2024: 7%","Sub-Saharan Africa<br>2025: 7.1%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(251,97,215,1)","dash":"solid"},"hoveron":"points","name":"Sub-Saharan Africa","legendgroup":"Sub-Saharan Africa","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(251,97,215,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(251,97,215,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[6.8289309999999999,8.2967005,9.0062080000000009,11.405332,11.719787,13.203227,13.882517999999999,14.212876,13.466414,13.704245,13.679682,14.014829000000001,17.464168999999998],"text":["World<br>2013: 6.8%","World<br>2014: 8.3%","World<br>2015: 9%","World<br>2016: 11.4%","World<br>2017: 11.7%","World<br>2018: 13.2%","World<br>2019: 13.9%","World<br>2020: 14.2%","World<br>2021: 13.5%","World<br>2022: 13.7%","World<br>2023: 13.7%","World<br>2024: 14%","World<br>2025: 17.5%"],"type":"scatter","mode":"lines+markers","line":{"width":1.8897637795275593,"color":"rgba(0,0,0,1)","dash":"solid"},"hoveron":"points","name":"World","legendgroup":"World","showlegend":true,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(0,0,0,1)","opacity":1,"size":5.6692913385826778,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,0,0,1)"}},"frame":null,"textposition":"middle right"},{"x":[1,13],"y":[30,30],"text":"","type":"scatter","mode":"lines","line":{"width":1.8897637795275593,"color":"rgba(0,0,255,1)","dash":"dash"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[24.083483000000001],"text":"East Asia and Pacific","hovertext":"East Asia and Pacific<br>2025: 24.1%","textfont":{"size":11.338582677165356,"color":"rgba(248,118,109,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"East Asia and Pacific","legendgroup":"East Asia and Pacific","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[8.6679510000000004],"text":"Europe and Central Asia","hovertext":"Europe and Central Asia<br>2025: 8.7%","textfont":{"size":11.338582677165356,"color":"rgba(196,154,0,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"Europe and Central Asia","legendgroup":"Europe and Central Asia","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[22.236709999999999],"text":"Latin America and Caribbean","hovertext":"Latin America and Caribbean<br>2025: 22.2%","textfont":{"size":11.338582677165356,"color":"rgba(83,180,0,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"Latin America and Caribbean","legendgroup":"Latin America and Caribbean","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[4.2857924000000001],"text":"Middle East, North<br />Africa, Afghanistan and<br />Pakistan","hovertext":"Middle East, North Africa, Afghanistan and Pakistan<br>2025: 4.3%","textfont":{"size":11.338582677165356,"color":"rgba(0,192,148,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"Middle East, North Africa, Afghanistan and Pakistan","legendgroup":"Middle East, North Africa, Afghanistan and Pakistan","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[14.629775],"text":"North America","hovertext":"North America<br>2025: 14.6%","textfont":{"size":11.338582677165356,"color":"rgba(0,182,235,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"North America","legendgroup":"North America","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[0.43468364999999998],"text":"South Asia","hovertext":"South Asia<br>2025: 0.4%","textfont":{"size":11.338582677165356,"color":"rgba(165,138,255,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"South Asia","legendgroup":"South Asia","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[7.0777025],"text":"Sub-Saharan Africa","hovertext":"Sub-Saharan Africa<br>2025: 7.1%","textfont":{"size":11.338582677165356,"color":"rgba(251,97,215,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"Sub-Saharan Africa","legendgroup":"Sub-Saharan Africa","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[17.464168999999998],"text":"World","hovertext":"World<br>2025: 17.5%","textfont":{"size":11.338582677165356,"color":"rgba(0,0,0,1)"},"type":"scatter","mode":"text","hoveron":"points","name":"World","legendgroup":"World","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[13.15],"y":[30],"text":"Global Target: 30% by 2030","hovertext":"","textfont":{"size":11.338582677165356,"color":"rgba(0,0,255,1)"},"type":"scatter","mode":"text","hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null,"textposition":"middle right"},{"x":[1,2,3,4,5,6,7,8,9,10,11,12,13],"y":[6.8289309999999999,8.2967005,9.0062080000000009,11.405332,11.719787,13.203227,13.882517999999999,14.212876,13.466414,13.704245,13.679682,14.014829000000001,17.464168999999998],"text":["World<br>2013: 6.8%","World<br>2014: 8.3%","World<br>2015: 9%","World<br>2016: 11.4%","World<br>2017: 11.7%","World<br>2018: 13.2%","World<br>2019: 13.9%","World<br>2020: 14.2%","World<br>2021: 13.5%","World<br>2022: 13.7%","World<br>2023: 13.7%","World<br>2024: 14%","World<br>2025: 17.5%"],"type":"scatter","mode":"lines+markers","line":{"width":6.8031496062992138,"color":"rgba(0,0,0,1)","dash":"solid"},"hoveron":"points","showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","marker":{"autocolorscale":false,"color":"rgba(0,0,0,1)","opacity":1,"size":11.338582677165356,"symbol":"circle","line":{"width":1.8897637795275593,"color":"rgba(0,0,0,1)"}},"frame":null,"textposition":"middle right"}],"layout":{"margin":{"t":90,"r":7.3059360730593621,"b":37.260273972602747,"l":37.260273972602747},"plot_bgcolor":"rgba(247,251,253,1)","paper_bgcolor":"rgba(220,238,248,1)","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724},"title":{"text":"<b>Marine Protected Areas for Global Regions<\/b><br><sup>Share of Territorial Waters Protected (%) between 2013-2025, against 2030's Global Target<\/sup>","font":{"color":"rgba(0,0,0,1)","family":"","size":21.253632212536321},"x":0.5,"xref":"paper","xanchor":"center"},"xaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[1,17],"tickmode":"array","ticktext":["2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"],"tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13],"categoryorder":"array","categoryarray":["2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"],"nticks":null,"ticks":"outside","tickcolor":"rgba(51,51,51,1)","ticklen":3.6529680365296811,"tickwidth":0.66417600664176002,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":false,"gridcolor":null,"gridwidth":0,"zeroline":false,"anchor":"y","title":{"text":"Years","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"yaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[0,36.719999999999999],"tickmode":"array","ticktext":["0","2","4","6","8","10","12","14","16","18","20","22","24","26","28","30","32","34","36"],"tickvals":[0,2,4,6,8,10,12,14,16,18,20,22,24,26.000000000000004,28,30,32,34,36],"categoryorder":"array","categoryarray":["0","2","4","6","8","10","12","14","16","18","20","22","24","26","28","30","32","34","36"],"nticks":null,"ticks":"outside","tickcolor":"rgba(51,51,51,1)","ticklen":3.6529680365296811,"tickwidth":0.66417600664176002,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":false,"gridcolor":null,"gridwidth":0,"zeroline":false,"anchor":"x","title":{"text":"Marine Protected Areas (%)","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"shapes":[],"showlegend":false,"legend":{"bgcolor":"rgba(255,255,255,1)","bordercolor":"transparent","borderwidth":1.8897637795275593,"font":{"color":"rgba(0,0,0,1)","family":"","size":11.68949771689498}},"hovermode":"closest","barmode":"relative"},"config":{"doubleClick":"reset","modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"source":"A","attrs":{"10d46a5370db":{"text":{},"colour":{},"x":{},"y":{},"type":"scatter"},"10d44dcf4c3c":{"text":{},"colour":{},"x":{},"y":{}},"10d41c486896":{"x":{},"xend":{},"y":{},"yend":{}},"10d433075792":{"text":{},"colour":{},"x":{},"y":{},"label":{}},"10d4688c5b3f":{"x":{},"y":{}},"10d46dee227f":{"text":{},"colour":{},"x":{},"y":{}},"10d478263191":{"text":{},"colour":{},"x":{},"y":{}}},"cur_data":"10d46a5370db","visdat":{"10d46a5370db":["function (y) ","x"],"10d44dcf4c3c":["function (y) ","x"],"10d41c486896":["function (y) ","x"],"10d433075792":["function (y) ","x"],"10d4688c5b3f":["function (y) ","x"],"10d46dee227f":["function (y) ","x"],"10d478263191":["function (y) ","x"]},"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
-<p>This line graph provides evidence in relation the research question: “Are the world’s regions close to meeting 30% marine protection targets set for 2030?”.</p>
+<p>This line graph provides evidence in relation to the research question: “Are the world’s regions close to meeting 30% marine protection targets set for 2030?”.</p>
 <p>Across the entire period, no region has met this target. Looking at 2025, East Asia and Pacific comes closest at 24.1%, followed by Latin America and Caribbean (22.2%), World (17.5%), North America (14.6%), Europe and Central Asia (8.7%), Sub-Saharan Africa (7.1%), Middle East, North Africa, Afghanistan and Pakistan (4.3%), and finally South Asia (0.4%).</p>
-<section id="interpretations" class="level3">
-<h3 class="anchored" data-anchor-id="interpretations">Interpretations</h3>
-<p>The wide variation, with most regions (and the world) following an increase in marine protected areas (MPA), while others remain stationary, motivates exploration of the possible reasons behind these trends.</p>
-<p><strong>Note</strong>: this section relies on inferences, not conclusive findings, and will examine only some of the findings. Not all.</p>
-<p>To begin with, North America engages with two interesting patterns. In 2014-2016 there was a rise in MPA by 17.7%. This could be explained by Obama’s expansion of 408,000 square miles to the Pacific Remote Islands Marine National Monument. In 2020-2021, there was a decline in MPA by 10.7%. However, I could not find a reason to why this may have occurred.</p>
-<p>In Latin America &amp; the Caribbean, there was a rise by 16.4% between 2015 to 2019. This could be due to multiple reasons. For instance: Chile, in 2015, announced the Nazca-Desventuradas Marine Park, considered one of the largest marine reserves in Americas, and in 2018, finalised Rapa Nui MPA, which protected 720,000 square kms. Mexico, in 2017, announced the Revillagigedo Archipelago National Park, this covers around 148,000 squared kms. Brazil created St Peter and St Paul Archipelago and Trindade and Martim Vaz, covering about 921,000 square kms.</p>
+<p>The closest to reach the global target was in general was in 2019 to 2020 by North America at 25.2%.</p>
+<section id="interpretations" class="level2">
+<h2 class="anchored" data-anchor-id="interpretations">Interpretations</h2>
+<p>The wide variation, with most regions (and the World) following an increase in marine protected areas (MPA), while others remain stationary, motivates exploration of the possible reasons behind these trends.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This section relies on inferences, not conclusive findings, and will examine only some of the findings. Not all</p>
+</div>
+</div>
+<p>To begin with, North America engages with two interesting patterns. In 2014-2016 there was a rise in MPA by 17.7%. This could be explained by Obama’s expansion of 408,000 miles<sup>2</sup> to the Pacific Remote Islands Marine National Monument. In 2020-2021, there was a decline in MPA by 10.7%. However, I could not find a reason to why this may have occurred.</p>
+<p>In Latin America &amp; the Caribbean, there was a rise by 16.4% between 2015 to 2019. This could be due to multiple reasons. For instance: Chile, in 2015, announced the Nazca-Desventuradas Marine Park, considered one of the largest marine reserves in Americas, and in 2018, finalised Rapa Nui MPA, which protected 720,000 km<sup>2</sup>s. Mexico, in 2017, announced the Revillagigedo Archipelago National Park, this covers around 148,000 km<sup>2</sup>s. Brazil created St Peter and St Paul Archipelago and Trindade and Martim Vaz, covering about 921,000 km<sup>2</sup>s.</p>
 <p>In Sub-Saharan Africa, there was a rise by 4.9% between 2018 to 2020. This could be due to the Department of Environmental Affairs, in South Africa, declaring a network of 20 MPAs in 2019. This was set to raise protection by 5%.</p>
 <p>I could not find an explanation for why East Asia and the Pacific rose by 8.1% in 2024-2025.</p>
 <p>Finally, two regions remained statutory for large lengths of time. South Asia, more notably, remained on 0.4% from 2013 to 2025, only increasing by 0.1%. In addition, the Middle East, North Africa, Afghanistan, and Pakistan stayed on 1.3/1.4% between 2013 to 2023. This could be due to the fishing communities within these regions, being reliant on marine resources.</p>
 </section>
 </section>
-<section id="summary" class="level2">
-<h2 class="anchored" data-anchor-id="summary">Summary</h2>
-<p>The final visualisation showed no regions, nor the world, has reached the global target (30%) of marine protected areas. The closest to reach this target was in 2019 to 2020 by North America at 25.2%. However, this has changed due to North America decreasing in MPA. Currently, the closest to this target is East Asia and the Pacific at 24.1%. The findings also show South Asia (0.4%) and the Middle East, North Africa, Afghanistan, and Pakistan (1.4%) to be stationary, which may explain why the World, as a whole, might fail to reach the global target. However, this is assumed to be because of the fishing communities within these regions reliant on marine resources.</p>
-<section id="limitations" class="level3">
-<h3 class="anchored" data-anchor-id="limitations">Limitations</h3>
+<section id="summary" class="level1">
+<h1>Summary</h1>
+<p>The final visualisation graph showed neither regions, nor the World, as a whole, has reached the global target (30%) of marine protected areas. The closest to reach this target was in 2019 to 2020 by North America at 25.2%. However, this has changed due to North America decreasing in MPA. Currently, the closest to this target is East Asia and the Pacific at 24.1%. The findings also show South Asia (0.4%) and the Middle East, North Africa, Afghanistan, and Pakistan (1.4%) to be stationary, which may explain why the World, as a whole, might fail to reach the global target. However, this is assumed to be because of the fishing communities within these regions reliant on marine resources.</p>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">Limitations</h2>
 <ul>
-<li><p>Whilst this project tries to explain why the regions rise, fall, or remain stationary, this is solely based on inferences. No research explains explicitly why the trends occur within these regions.</p></li>
+<li><p>Whilst this project tries to explain why the regions rise, fall, or remain stationary, this is solely based on inferences. No research explains factually why the trends occur within these regions.</p></li>
 <li><p>This project uses regions established by World Bank. Note that these regions vary in countries within. For instance: North America only consists of 3 countries, whilst East Asia and Pacific consist of 38. In smaller regions, a single country can affect the chart drastically in comparison to a larger region.</p></li>
 <li><p>Only 181 countries were used, and some of these countries may be landlocked.</p></li>
 </ul>
 </section>
-<section id="future-directions" class="level3">
-<h3 class="anchored" data-anchor-id="future-directions">Future Directions</h3>
-<p>Future directions can look at whether the techniques used to protect these marine areas, are actually effective. This can inform what techniques are beneficial to use in order to protect these marine areas, and what should be avoided. Therefore, providing a plan of action to this line plot, to help reach the 30% global target.</p>
-</section>
+<section id="future-directions" class="level2">
+<h2 class="anchored" data-anchor-id="future-directions">Future Directions</h2>
+<p>Future directions could evaluate the techniques used to protect these marine areas, to ensure effectiveness. This can inform what techniques are beneficial to use in order to protect these marine areas, and what should be avoided. Therefore, it would provide a plan of action to this line plot to help reach the 30% global target.</p>
 </section>
 <section id="ai-declaration" class="level2">
 <h2 class="anchored" data-anchor-id="ai-declaration">AI declaration</h2>
 <p>I used AI in accordance to the University of Sheffield’s guidelines. For example:</p>
 <ul>
 <li><p>The Git tile in RStudio did not come up. I used AI to help me, AI said to write “git status” in the terminal and follow the steps the terminal recommended.</p></li>
-<li><p>During my coding, sometimes the code did not work regardless of following the lecture slides. I used AI to help me understand and explain the errors and tracebacks within this project.</p></li>
+<li><p>During my coding, sometimes the code did not work regardless of following the lecture slides. I used AI to help me understand errors and tracebacks within this project if threads didn’t help first.</p></li>
 </ul>
 </section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References:</h2>
-<p>“Data Page: World regions according to the World Bank”. Our World in Data (2026). Data adapted from World Bank. Retrieved from <a href="https://archive.ourworldindata.org/20261211-132346/grapher/world-regions-according-to-the-world-bank.html" class="uri">https://archive.ourworldindata.org/20261211-132346/grapher/world-regions-according-to-the-world-bank.html</a> [online resource] (archived on December 11, 2026).</p>
-<p>Protected Planet WDPA and WD-OECM data, UNEP-WCMC and IUCN, via World Bank (2026) – processed by Our World in Data. “Share of marine territorial waters that are protected” [dataset]. Protected Planet WDPA and WD-OECM data, UNEP-WCMC and IUCN, via World Bank, “World Development Indicators 129” [original data]. Retrieved December 13, 2026 from <a href="https://archive.ourworldindata.org/20261211-132346/grapher/marine-protected-areas.html" class="uri">https://archive.ourworldindata.org/20261211-132346/grapher/marine-protected-areas.html</a> (archived on December 11, 2026).</p>
 </section>
+<section id="references" class="level1">
+<h1>References</h1>
+<p>Data Page: World regions according to the World Bank. (2026). <em>Our World in Data</em>. Data adapted from World Bank. <a href="https://archive.ourworldindata.org/20261211-132346/grapher/world-regions-according-to-the-world-bank.html" class="uri">https://archive.ourworldindata.org/20261211-132346/grapher/world-regions-according-to-the-world-bank.html</a> (Archived on December 11, 2026).</p>
+<p>Protected Planet WDPA and WD‑OECM data, UNEP‑WCMC and IUCN, via World Bank. (2026). <em>Share of marine territorial waters that are protected</em> [dataset]. Processed by Our World in Data. Original data from World Bank, <em>World Development Indicators 129</em>. Retrieved December 13, 2026, from <a href="https://archive.ourworldindata.org/20261211-132346/grapher/marine-protected-areas.html" class="uri">https://archive.ourworldindata.org/20261211-132346/grapher/marine-protected-areas.html</a> (Archived on December 11, 2026).</p>
 </section>
 
 </main>
