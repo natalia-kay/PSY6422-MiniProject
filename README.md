@@ -6,19 +6,21 @@ This project was written in R through a Quarto Document using Github to create t
 
 ## Repository Structure
 
-"index.qmd" - the main document which consists of the research question, coding and analysis.
+"index_files" - the figures and libraries used by the report.
 
-"index.html" - the rendered output report.
-
-"index_files/" - the figures and libraries used by the report.
-
-"marine-protected-areas.csv" - the raw dataset, by Our World in Data, that was used for this project.
-
-"styles.css" - the website styling file (blue wallpaper).
+"LICENSE" - MIT License used for this project.
 
 "PSY6422-MiniProject.Rproj" - the RStudio project.
 
-"LICENSE" - MIT License used for this project.
+"README.md" - This Readme file.
+
+"index.html" - the rendered output report.
+
+"index.qmd" - the main document which consists of the research question, coding and analysis.
+
+"marine-protected-areas.csv" - the raw dataset, by Our World in Data, that was used for this project.
+
+"styles.css" - the website styling file.
 
 ## Reproducing the Analysis
 
