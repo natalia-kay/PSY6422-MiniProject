@@ -12,7 +12,7 @@ This project was written in R through a Quarto Document using Github to create t
 
 "PSY6422-MiniProject.Rproj" - the RStudio project.
 
-"README.md" - This Readme file.
+"README.md" - this Readme file.
 
 "index.html" - the rendered output report.
 
